@@ -12,11 +12,11 @@
 
 **Source message:** The latest WGM refresh failed.
 
-**Latest checked at:** 2026-12-02T17:24:55.517522+00:00
+**Latest checked at:** 2026-12-02T18:14:58.230777+00:00
 
 **Latest verified at:** 2026-11-28T03:52:54.585741+00:00
 
-**Public brief generated at:** 2026-12-02T17:40:37.365927+00:00
+**Public brief generated at:** 2026-12-02T18:25:21.775689+00:00
 
 ## Corn
 
