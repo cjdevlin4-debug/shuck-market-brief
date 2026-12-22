@@ -6,17 +6,17 @@
 
 **Latest verified report date:** 2026-12-21
 
-**Source status:** Current
+**Source status:** Awaiting new WGM report
 
-**Source state:** `current`
+**Source state:** `awaiting_report`
 
-**Source message:** SHUCK checked WGM and the latest verified report remains current.
+**Source message:** SHUCK checked WGM, but a newer report has not been published yet.
 
-**Latest checked at:** 2026-12-22T03:56:45.700997+00:00
+**Latest checked at:** 2026-12-22T06:40:22.980872+00:00
 
 **Latest verified at:** 2026-12-22T03:18:14.387895+00:00
 
-**Public brief generated at:** 2026-12-22T04:05:15.512483+00:00
+**Public brief generated at:** 2026-12-22T06:56:04.739625+00:00
 
 ## Corn
 
