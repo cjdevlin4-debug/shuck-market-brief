@@ -12,11 +12,11 @@
 
 **Source message:** SHUCK checked WGM, but a newer report has not been published yet.
 
-**Latest checked at:** 2026-12-26T03:04:17.806638+00:00
+**Latest checked at:** 2026-12-26T05:48:03.370152+00:00
 
 **Latest verified at:** 2026-12-25T02:30:14.112585+00:00
 
-**Public brief generated at:** 2026-12-26T03:17:02.862866+00:00
+**Public brief generated at:** 2026-12-26T06:26:38.897200+00:00
 
 ## Corn
 
