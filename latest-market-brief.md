@@ -4,47 +4,47 @@
 
 **Preferred market:** WGM Prentice
 
-**Latest verified report date:** 2026-12-29
+**Latest verified report date:** 2026-12-30
 
-**Source status:** Awaiting new WGM report
+**Source status:** Current
 
-**Source state:** `awaiting_report`
+**Source state:** `current`
 
-**Source message:** SHUCK checked WGM, but a newer report has not been published yet.
+**Source message:** Latest WGM market data was successfully collected and verified.
 
-**Latest checked at:** 2026-12-30T06:13:59.419779+00:00
+**Latest checked at:** 2026-12-31T02:35:34.502719+00:00
 
-**Latest verified at:** 2026-12-30T02:39:53.186663+00:00
+**Latest verified at:** 2026-12-31T02:35:34.502719+00:00
 
-**Public brief generated at:** 2026-12-30T06:59:17.811175+00:00
+**Public brief generated at:** 2026-12-31T02:52:37.629404+00:00
 
 ## Corn
 
 | Delivery | Cash | Basis | Futures | Futures Price | Cash Strength | Basis Strength | Prentice Competitiveness | Regional Signal | Prior State Date | Cash Change | Basis Change | Futures Change |
 |---|---:|---:|---|---:|---|---|---|---|---|---:|---:|---:|
-| Dec 26 | $4.31 | -0.15 | CH27 | $4.46 | Extremely high | Weak | Very strong | MATERIAL_DISAGREEMENT | 2026-12-28 | +0.09 | 0.00 | +0.08 |
-| Jan 27 | $4.31 | -0.15 | CH27 | $4.46 | Extremely high | Weak | Very strong | MATERIAL_DISAGREEMENT | 2026-12-28 | +0.09 | 0.00 | +0.08 |
-| Feb 27 | $4.31 | -0.15 | CH27 | $4.46 | Extremely high | Slightly weak | Very strong | MATERIAL_DISAGREEMENT | 2026-12-28 | +0.09 | 0.00 | +0.08 |
-| Mar 27 | $4.34 | -0.12 | CH27 | $4.46 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| Apr 27 | $4.39 | -0.18 | CK27 | $4.57 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| May 27 | $4.42 | -0.15 | CK27 | $4.57 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| Jun 27 | $4.47 | -0.18 | CN27 | $4.65 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| Jul 27 | $4.50 | -0.15 | CN27 | $4.65 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| Sep 27 | $4.30 | -0.37 | CU27 | $4.67 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| Oct 27 | $4.48 | -0.35 | CZ27 | $4.83 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
+| Dec 26 | $4.29 | -0.15 | CH27 | $4.44 | Extremely high | Weak | Very strong | MATERIAL_DISAGREEMENT | 2026-12-29 | -0.02 | 0.00 | -0.02 |
+| Jan 27 | $4.29 | -0.15 | CH27 | $4.44 | Extremely high | Weak | Very strong | MATERIAL_DISAGREEMENT | 2026-12-29 | -0.02 | 0.00 | -0.02 |
+| Feb 27 | $4.29 | -0.15 | CH27 | $4.44 | Extremely high | Slightly weak | Very strong | MATERIAL_DISAGREEMENT | 2026-12-29 | -0.02 | 0.00 | -0.02 |
+| Mar 27 | $4.32 | -0.12 | CH27 | $4.44 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
+| Apr 27 | $4.37 | -0.18 | CK27 | $4.54 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
+| May 27 | $4.39 | -0.15 | CK27 | $4.54 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
+| Jun 27 | $4.45 | -0.18 | CN27 | $4.63 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
+| Jul 27 | $4.48 | -0.15 | CN27 | $4.63 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
+| Sep 27 | $4.30 | -0.36 | CU27 | $4.66 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
+| Oct 27 | $4.46 | -0.35 | CZ27 | $4.81 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
 
 ## Soybeans
 
 | Delivery | Cash | Basis | Futures | Futures Price | Cash Strength | Basis Strength | Prentice Competitiveness | Regional Signal | Prior State Date | Cash Change | Basis Change | Futures Change |
 |---|---:|---:|---|---:|---|---|---|---|---|---:|---:|---:|
-| Dec 26 | $12.43 | -0.23 | SF27 | $12.66 | High | Normal | Very strong | CONSISTENT | 2026-12-28 | +0.09 | 0.00 | +0.09 |
-| Jan 27 | $12.44 | -0.22 | SF27 | $12.66 | High | Normal | Very strong | CONSISTENT | 2026-12-28 | +0.09 | 0.00 | +0.09 |
-| Feb 27 | $12.39 | -0.22 | SH27 | $12.61 | High | Normal | Competitive | CONSISTENT | 2026-12-28 | +0.07 | 0.00 | +0.07 |
-| Mar 27 | $12.38 | -0.23 | SH27 | $12.61 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| Apr 27 | $12.30 | -0.35 | SK27 | $12.65 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| May 27 | $12.34 | -0.31 | SK27 | $12.65 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| Jun 27 | $12.34 | -0.35 | SN27 | $12.69 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| Jul 27 | $12.38 | -0.31 | SN27 | $12.69 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
+| Dec 26 | $12.43 | -0.23 | SF27 | $12.66 | High | Normal | Very strong | CONSISTENT | 2026-12-29 | 0.00 | 0.00 | +0.01 |
+| Jan 27 | $12.44 | -0.22 | SF27 | $12.66 | High | Normal | Very strong | CONSISTENT | 2026-12-29 | 0.00 | 0.00 | +0.01 |
+| Feb 27 | $12.38 | -0.22 | SH27 | $12.60 | High | Normal | Competitive | CONSISTENT | 2026-12-29 | -0.01 | 0.00 | -0.01 |
+| Mar 27 | $12.37 | -0.23 | SH27 | $12.60 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
+| Apr 27 | $12.29 | -0.35 | SK27 | $12.64 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
+| May 27 | $12.33 | -0.31 | SK27 | $12.64 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
+| Jun 27 | $12.32 | -0.35 | SN27 | $12.67 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
+| Jul 27 | $12.36 | -0.31 | SN27 | $12.67 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
 
 ## Interpretation rules
 
