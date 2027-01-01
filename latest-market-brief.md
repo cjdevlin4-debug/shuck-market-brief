@@ -10,13 +10,13 @@
 
 **Source state:** `current`
 
-**Source message:** Latest WGM market data was successfully collected and verified.
+**Source message:** SHUCK checked WGM and the latest verified report remains current.
 
-**Latest checked at:** 2027-01-01T02:42:02.973349+00:00
+**Latest checked at:** 2027-01-01T03:49:30.877341+00:00
 
 **Latest verified at:** 2027-01-01T02:42:02.973349+00:00
 
-**Public brief generated at:** 2027-01-01T02:58:55.016025+00:00
+**Public brief generated at:** 2027-01-01T03:57:05.677848+00:00
 
 ## Corn
 
